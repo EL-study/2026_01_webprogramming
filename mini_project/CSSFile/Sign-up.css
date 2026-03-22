@@ -1,0 +1,124 @@
+h1 {
+    padding-left: 50%;
+    margin-left: -55px;
+    margin-top: 50px;
+  }
+
+  .all {
+    border: 2px solid gray;
+    width: 500px;
+    height: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3%;
+  }
+
+  * {
+    box-sizing: border-box;
+    outline: none;
+  }
+
+  #submit2 {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+  }
+  #submit2:hover {
+    background-color: white;
+    color: black;
+  }
+  body {
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 14px;
+    line-height: 1.5em;
+    color: #222;
+    margin: 0;
+  }
+
+  a {
+    text-decoration: none;
+    color: #222;
+  }
+
+  .member {
+    width: 400px; /* border: 1px solid #000; */
+    margin: auto; /* 중앙 정렬 */
+    padding: 0 20px;
+    margin-bottom: 20px;
+  }
+
+  .member .logo {
+    display: block; /* 로고는 이미지라 인라인 블록이니까 마진 오토 안됨 */
+    margin: 50px auto;
+  }
+
+  .member .field {
+    margin: 5px 0;
+  }
+
+  .member b {
+    display: block; /* display:block으로 수직정렬 */
+    margin-bottom: 5px;
+  }
+
+  .member input:not(input[type="radio"]),
+  .member select {
+    border: 1px solid #dadada;
+    padding: 15px;
+    width: 100%;
+    margin-bottom: 5px;
+  }
+
+  .member input[type="button"] {
+    background-color: black; /* 버튼 색 상의하고 바꾸기 */
+    color: #fff;
+  }
+
+  .member input[type="button"]:hover {
+    background-color: white; /* 버튼 색 상의하고 바꾸기 */
+    color: black;
+  }
+
+  .member input:focus,
+  .member select:focus {
+    border: 1px solid black; /* 버튼색이랑 같은색으로 통일 바꿀 수 있음 */
+  }
+
+  .member input[type="submit"]:hover {
+    background-color: white;
+    color: black;
+  }
+
+  .field.birth div {
+    display: flex;
+    gap: 10px; /* 간격 벌려주기 */
+  }
+
+  .field.tel-number div {
+    display: flex;
+  }
+
+  .field.gender div {
+    border: 1px solid #dadada;
+  }
+
+  .placehold-text {
+    display: block;
+    position: relative;
+  }
+
+  .placehold-text::before {
+    position: absolute;
+    right: 20px;
+    top: 13px;
+    pointer-events: none; /* 이것도 배우지 않은 내용인데 상의 후 결정 */
+  }
+
+  @media (max-width: 768px) {
+    .member {
+      width: 100%;
+    }
+  }
+  [type="radio"] {
+    accent-color: black;
+  }

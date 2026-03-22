@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DMUshoppingmall-서명란</title>
+    <link rel="stylesheet" href="../CSSFile/Payment.css" />
+  </head>
+  <body onload="init()">
+    <div>
+      <a href="Mainpage.html">
+        <img id="logoimg" src="../ImageFile/logo.png" alt="로고" />
+      </a>
+    </div>
+    <hr />
+    <div id="headline">
+      <span class="hdline"><b>서명란</b></span>
+      <span id="rightf">
+        <h4>
+          옵션선택 &gt; 장바구니&gt; <span class="textcol">주문/결제</span> &gt;
+          주문 완료
+        </h4>
+      </span>
+      <hr class="thickhr" />
+      <h3>서명을 해주세요.</h3>
+      <hr />
+      <div id="signcanvas">
+      <canvas
+        id="myCanvas"
+        style="background-color: white"
+        width="400"
+        height="300"
+      ></canvas></div>
+      <script>
+        var canvas, context;
+
+        function init() {
+          canvas = document.getElementById("myCanvas");
+          context = canvas.getContext("2d");
+
+          context.lineWidth = 3; // 2
+          context.strokeStyle = "black";
+
+          canvas.addEventListener(
+            "mousemove",
+            function (e) {
+              move(e);
+            },
+            false
+          );
+          canvas.addEventListener(
+            "mousedown",
+            function (e) {
+              down(e);
+            },
+            false
+          );
+          canvas.addEventListener(
+            "mouseup",
+            function (e) {
+              up(e);
+            },
+            false
+          );
+          canvas.addEventListener(
+            "mouseout",
+            function (e) {
+              out(e);
+            },
+            false
+          );
+        }
+
+        var startX = 0,
+          startY = 0;
+        var dragging = false;
+
+        function draw(curX, curY) {
+          context.beginPath();
+          context.moveTo(startX, startY);
+          context.lineTo(curX, curY);
+          context.stroke();
+        }
+
+        function down(e) {
+          startX = e.offsetX;
+          startY = e.offsetY;
+          dragging = true;
+        }
+
+        function up(e) {
+          dragging = false;
+        }
+
+        function move(e) {
+          if (!dragging) return;
+          var curX = e.offsetX,
+            curY = e.offsetY;
+          draw(curX, curY);
+          startX = curX;
+          startY = curY;
+        }
+
+        function out(e) {
+          dragging = false;
+        }
+      </script>
+      <a href="Payment-fin.html" id="paybut">서명하기</a>
+    </div>
+  </body>
+</html>

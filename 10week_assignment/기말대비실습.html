@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>알림 박스</title>
+  <style>
+    .alert-box {
+      width: 320px;
+      height: 220px;
+      border: 2px solid #7f9cf5;
+      background: #f0f4ff;
+      border-radius: 10px;
+      text-align: center;
+      margin: 40px auto;
+      transition: border 0.3s, transform 0.3s;
+    }
+    .alert-box:hover {
+      border: 2px solid #374151;
+      transform: scale(1.03);
+    }
+    .alert-title {
+      margin-top: 30px;
+      font-size: 1.4em;
+      color: #374151;
+    }
+    table {
+      width: 80%;
+      margin: 18px auto 0 auto;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #7f9cf5;
+      padding: 6px 0;
+      text-align: center;
+    }
+    th {
+      background: #7f9cf5;
+      color: #fff;
+    }
+    tr:nth-child(even) {
+      background: #e0eaff;
+    }
+  </style>
+</head>
+<body>
+  <div class="alert-box">
+    <div class="alert-title">알림</div>
+    <table>
+      <tr>
+        <th>날짜</th>
+        <th>내용</th>
+      </tr>
+      <tr>
+        <td>6/12</td>
+        <td>과제 제출</td>
+      </tr>
+      <tr>
+        <td>6/23</td>
+        <td>기말고사</td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

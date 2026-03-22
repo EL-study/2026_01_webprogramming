@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>transition</title>
+    <style>
+        .translate {
+            width: 100px;
+            height: 100px;
+            background-color: pink;
+        }
+        .translate:hover{
+            transform: translate(80px, 80px);
+        } 
+        
+        .scale {
+            position: relative;
+            top: 100px;
+            left: 100px;
+            width: 100px;
+            height: 100px;
+            background-color: lightgoldenrodyellow;
+        }
+        .scale:hover{
+            transform: scale(2, 2);
+        }
+
+        .rotate {
+            position: relative;
+            left: 280px;
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+        }
+        .rotate:hover{
+            transform: rotate(45deg);
+        }
+
+        .skew {
+            position: relative;
+            left: 450px;
+            width: 100px;
+            height: 100px;
+            background-color: lightgreen;
+        }
+        .skew:hover{
+            transform: skew(30deg, 30deg);
+        }
+    </style>
+</head>
+<body>
+    <!-- 2차원 변형 -->
+    <div class="translate">translate</div>
+    <div class="scale">scale</div>
+    <div class="rotate">rotate</div>
+    <div class="skew">skew</div>
+</body>
+</html>

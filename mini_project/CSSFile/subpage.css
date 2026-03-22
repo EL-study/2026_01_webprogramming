@@ -1,0 +1,332 @@
+/*-------------전체비율-------------------*/
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.hi {
+  display: flex;
+  width: 100%;
+}
+
+a {
+  text-decoration-line: none;
+}
+
+/*--------------헤더비율-----------------*/
+
+.hedaerbar1 {
+  /* 매장, 고객, 로그인, 회원가입 폰트 및 크기 */
+  background-color: white;
+  display: inline;
+  color: black;
+  font-size: calc(0.7vw + 0.8%);
+}
+
+header {
+  /* 헤더 컨테이너 크기 */
+  width: 100%;
+  margin-left: -10px;
+  height: calc(8.3vh + 0.3%);
+  border-bottom: 0.5px solid black;
+}
+
+.Logo {
+  /* 이미지 크기 및 간격 */
+  width: calc(7vw + 20px);
+  height: calc(4vh + 1%);
+  display: block;
+  margin-left: calc(58vw - 13vw);
+  margin-right: auto;
+  position: absolute;
+  margin-top: 0.5%;
+  justify-content: center;
+}
+
+.img1,
+.img2 {
+  /* 서치 옆 이미지들 */
+  width: calc(1vw + 10px);
+  height: calc(1vw + 10px);
+  display: flex;
+}
+
+body header nav {
+  /* 매장 등등 서로 간격 */
+  float: right;
+  margin-top: calc(0.5vh);
+  margin-right: calc(1vw);
+}
+
+.searchsize {
+  /* 검색 및 이미지 간격 */
+  margin-top: 1.8%;
+  display: flex;
+  float: right;
+  margin-right: -10%;
+  gap: calc(0.4vw + 1%);
+}
+
+.ser {
+  width: calc(8vw + 10px);
+}
+
+/*---------------왼쪽비율-----------------*/
+
+aside {
+  font-size: calc(1vw + 1.2%);
+  width: 12%;
+  height: 100%;
+  margin-left: -12px;
+  border-bottom: 0.5px solid black;
+  border-right: 0.5px solid black;
+}
+
+.menutitle {
+  margin-bottom: 7%;
+}
+
+.hi aside ul {
+  font-family: "title";
+  padding-bottom: 10%;
+  padding-top: 20%;
+  padding-left: 23%;
+  padding-right: auto;
+}
+
+.hi aside ul li {
+  list-style-type: none;
+  padding-bottom: 10%;
+}
+
+.hi aside ul li a {
+  color: gray;
+  font-size: calc(0.9vw + 0.5%);
+}
+
+/*-------------메뉴비율-------------------*/
+main section h3 {
+  /*상품타이틀 이름*/
+  margin-top: 2%;
+  font-size: calc(1.5vw + 0.5%);
+  margin-left: 5%;
+  width: 2018px;
+  width: 100%;
+  padding-top: 1%;
+}
+
+main a {
+  color: black;
+}
+
+main section a img {
+  /*상품들 이미지 간격*/
+  padding-right: 3%;
+  padding-left: 6%;
+}
+
+main {
+  /*메인의 총 가로 비율*/
+  width: 100%;
+}
+
+.bestimg {
+  /*베스트이미지의 가로비율*/
+  width: 15%;
+}
+
+section {
+  /*글꼴*/
+  font-family: "title";
+}
+
+.itemname {
+  /*아이템이름 컨테이너 크기*/
+  width: 100%;
+  padding-top: 1%;
+}
+
+.itemname a {
+  /*상품들 이름의 간격 */
+  font-size: calc(0.7vw + 1%);
+  padding-right: 1%;
+  padding-left: 6%;
+}
+
+.money {
+  /*상품 가격 컨테이너 크기*/
+  width: 100%;
+  padding-top: 1%;
+  padding-bottom: 1%;
+}
+
+.money a {
+  /*상품 가격 간격*/
+  font-size: calc(0.7vw + 0.7%);
+  padding-right: 15.3%;
+  padding-left: 6%;
+}
+
+.Layout {
+  float: right;
+  width: calc(0.1vw + 5%);
+  height: calc(0.1vw + 2%);
+  margin-right: 3%;
+  margin-top: 1.5%;
+}
+
+.Layout:hover {
+  cursor: pointer;
+}
+
+/*---------------폰트비율-----------------*/
+
+@font-face {
+  font-family: "title";
+  src: url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2104@1.0/HANBatang.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.option {
+  margin-top: calc(200px + 1vw);
+  margin-bottom: 10%;
+  width: calc(6.8vw + 40%);
+  font-size: calc(1px + 1vw);
+}
+
+.mo1 {
+  width: 100%;
+  height: 20%;
+  position: absolute;
+  margin-top: 7%;
+  margin-left: 4.5%;
+  font-size: calc(0px + 1vw);
+}
+
+.hia {
+  width: calc(20vw + 1vw);
+  height: calc(10vw + 1vw);
+}
+
+.name1-1 {
+  font-size: calc(5px + 1vw);
+}
+
+p {
+  color: gray;
+}
+
+.hr {
+  width: 100%;
+}
+
+.mo2 {
+  width: 20%;
+  height: calc(50vw + 1vw);
+  position: absolute;
+  margin-top: 7%;
+  margin-left: 40%;
+  font-size: calc(0px + 1vw);
+}
+
+.im1 {
+  width: calc(12vw + 20%);
+  height: calc(32vw + 30%);
+}
+
+tr,
+td {
+  width: 10px;
+  height: 30px;
+  text-align: center;
+}
+
+th {
+  width: calc(10vw + 1vw);
+  height: calc(1vw + 1vw);
+}
+
+.by * {
+  border-collapse: collapse;
+  border: 1px solid black;
+}
+
+.by {
+  width: calc(0.5vw + 20%);
+  border-collapse: collapse;
+  margin-top: 2%;
+}
+
+.titlea {
+  width: 19%;
+  height: 5%;
+  position: absolute;
+  margin-top: 3.9%;
+  margin-left: 4.5%;
+  font-size: calc(0px + 1vw);
+}
+
+.titlea2 {
+  width: 16.4%;
+  height: 5%;
+  position: absolute;
+  margin-top: 3.9%;
+  margin-left: 4.5%;
+  font-size: calc(0px + 1vw);
+}
+
+main {
+  display: flex;
+}
+
+.imge2 {
+  margin-top: 30%;
+}
+
+.sa {
+  font-size: calc(5px + 1vw);
+}
+
+.sa2 {
+  font-size: calc(5px + 1vw);
+}
+
+.sa3 {
+  font-size: calc(5px + 1vw);
+  margin-bottom: 8%;
+}
+
+button {
+  background-color: black;
+  color: white;
+  font-size: calc(5px + 1vw);
+  width: calc(7.75vw + 1vw);
+  height: calc(3vw + 1vw);
+  border: 0.5px solid black;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+
+.aimg {
+  width: 20%;
+  height: calc(50vw + 1vw);
+  position: absolute;
+  margin-top: 200%;
+  margin-left: -70%;
+  font-size: calc(0px + 1vw);
+}
+
+.upbutton {
+  position: fixed;
+  margin-top: calc(17vw);
+  margin-left: calc(42vw);
+  font-size: calc(0px + 1vw);
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Float 속성과 Clear 속성 예제</title>
+  <style>
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .float-left {
+      float: left;
+      width: 100px;
+      height: 100px;
+      background: red;
+    }
+    .float-right {
+      float: right;
+      width: 100px;
+      height: 100px;
+      background: blue;
+    }
+  </style>
+</head>
+<body>
+  <div class="clearfix">
+    <div class="float-left">Float Left</div>
+    <div class="float-right">Float Right</div>
+    <p>이 텍스트는 플로팅된 요소의 주위를 둘러쌉니다.</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DMUshoppingmall-주문/결제</title>
+    <link rel="stylesheet" href="../CSSFile/Payment.css" />
+  </head>
+  <body>
+    <div>
+      <a href="Mainpage.html"
+        ><img id="logoimg" src="../ImageFile/logo.png" alt="로고"
+      /></a>
+    </div>
+    <hr />
+    <div id="headline">
+      <span class="hdline"><b>주문/결제</b></span>
+      <span id="rightf"
+        ><h4>
+          옵션선택 &gt; 장바구니&gt; <span class="textcol">주문/결제</span> &gt;
+          주문 완료
+        </h4></span
+      >
+      <hr class="thickhr" />
+    </div>
+    <form action="Signforpay.html">
+      <div id="tbbox">
+        <table>
+          <caption>
+            구매자정보
+          </caption>
+          <tr>
+            <th>이름</th>
+            <td>신동수</td>
+          </tr>
+          <tr>
+            <th>이메일</th>
+            <td>tlsehdtn12@dongyang.ac.kr</td>
+          </tr>
+          <tr>
+            <th>휴대폰 번호</th>
+            <td>
+              <input
+                id="telnum"
+                type="tel"
+                placeholder="010-8773-5793"
+              /><button>수정</button>쿠폰/티켓정보는 구매한 분의 번호로
+              전송됩니다.<br />
+              <div>
+                <small
+                  >* 인증 번호를 못 받았다면, 1577-1893 번호 차단 및 스팸 설정을
+                  확인해 주세요.
+                </small>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="tbbox">
+        <table>
+          <caption>
+            받는사람정보
+            <button id="shipchange">배송지변경</button>
+          </caption>
+          <tr>
+            <th>이름</th>
+            <td>신동수</td>
+          </tr>
+          <tr>
+            <th>배송주소</th>
+            <td>서울특별시 양천구 남부순환로 83길 47 401동 203호</td>
+          </tr>
+          <tr>
+            <th>연락처</th>
+            <td>010-8773-5793</td>
+          </tr>
+          <tr>
+            <th>배송 요청사항</th>
+            <td>
+              <select name="ship" id="ship">
+                <option value="">배송 시 요청사항을 선택해주세요</option>
+                <option value="">부재 시 경비실에 맡겨주세요</option>
+                <option value="">부재 시 택배함에 넣어주세요</option>
+                <option value="">부재 시 집 앞에 놔주세요</option>
+                <option value="">배송 전 연락 바랍니다</option>
+                <option value="">
+                  파손의 위험이 있는 상품입니다. 배송 시 주의해 주세요
+                </option>
+                <option value="">직접 입력</option>
+              </select>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="tbbox">
+        <table>
+          <caption>
+            상품 정보
+          </caption>
+          <tr>
+            <td>
+              <img
+                id="productimg"
+                src="..//ImageFile/photo.jpeg"
+                alt=""
+              />
+              <a
+                >&nbsp;드리밍 레글런 오버핏 반팔 티셔츠 오트밀 <br>&nbsp;
+                <span id="option-con">옵션: M / 재고 5개 이상</span></a
+              >
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="tbbox">
+        <table>
+          <caption>
+            결제정보
+          </caption>
+          <tr>
+            <th>총상품가격</th>
+            <td>36,000원</td>
+          </tr>
+          <tr>
+            <th>즉시할인</th>
+            <td>-11,100원</td>
+          </tr>
+          <tr>
+            <th>할인쿠폰</th>
+            <td>-00000원&emsp;&emsp;&emsp;<button>할인쿠폰선택</button></td>
+          </tr>
+          <tr>
+            <th>배송비</th>
+            <td>DMUF 회원은 배송비 무료!</td>
+          </tr>
+          <tr>
+            <th>적립금</th>
+            <td>0원&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;보유 : 0원</td>
+          </tr>
+          <tr>
+            <th>카드 즉시할인</th>
+            <td>0원</td>
+          </tr>
+          <tr>
+            <th>총결제금액</th>
+            <td>24,900원</td>
+          </tr>
+        </table>
+      </div>
+      <a href="signforpay.html" id="paybut">결제하기</a>
+    </form>
+  </body>
+</html>

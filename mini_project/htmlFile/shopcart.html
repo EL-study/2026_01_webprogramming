@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DMUF-Shopping basket</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../CSSFile/Shopcart.css">
+  </head>
+  <body>
+    <h1 class="title">장바구니</h1>
+    <h4>옵션선택 &gt; <span>장바구니</span> &gt; 주문/결제 &gt; 주문 완료</h4>
+    <div class="sel">
+      <div id="sel1">
+        <a href="shopcart.html"
+          ><center>일반구매(1)</center></a
+        >
+      </div>
+      <div id="sel2">
+        <a href="shopcart2.html"
+          ><center>정기배송(0)</center></a
+        >
+      </div>
+    </div>
+
+    <div id="op-body">
+      <div>
+        <table>
+          <tr>
+            <th>전체 1개</th>
+            <th colspan="2">상품명(옵션)</th>
+            <th>판매가</th>
+            <th>수량</th>
+            <th>주문 금액</th>
+            <th>배송비</th>
+          </tr>
+
+          <tr id="cart-item">
+            <td id="op1">1</td>
+            <td id="op2">
+              <img
+                src="../ImageFile/photo.jpeg"
+                id="img"
+              />
+            </td>
+            <td>
+              <div id="details">
+                <span id="option-name"
+                  >드리밍 레글런 오버핏 반팔 티셔츠 오트밀
+                  4.8
+                </span>
+                  <br>
+                  <br>
+                <span id="option-con">옵션: M / 재고 5개 이상</span>
+              </div>
+            </td>
+            <td id="op3">24,900</td>
+            <td id="op4">1</td>
+            <td id="op5">24,900</td>
+            <td id="op6">배송비 무료</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+    <div>
+      <a href="../htmlFile/payment.html"
+        ><center><button id="order">주문하기</button></center></a
+      >
+    </div>
+  </body>
+</html>
